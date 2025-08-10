@@ -60,30 +60,16 @@
           </div>
           <div class="hidden sm:ml-6 sm:block">
             <div class="flex space-x-4">
+
               <RouterLink
-              to="/"
+              to="/home"
               class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white"
               >Inicio</RouterLink>
 
               <RouterLink
-              to="/usuarios"
+              to="/Citas"
               class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white"
-              >Usuarios</RouterLink>
-
-              <RouterLink
-              to="/juegos"
-              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white"
-              >Juegos</RouterLink>
-
-              <RouterLink
-              to="/votacion"
-              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white"
-              >Votacion</RouterLink>
-
-              <RouterLink
-              to="/ranking"
-              class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white"
-              >Ranking</RouterLink>
+              >Programar</RouterLink>
 
             </div>
           </div>

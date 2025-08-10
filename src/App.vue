@@ -1,11 +1,18 @@
 <script setup lang="ts">
-import { RouterView } from 'vue-router'
+import { RouterView, useRoute } from 'vue-router'
+import { computed } from 'vue'
 import NavBar from '@/components/ui/NavBar.vue'
+
+const route = useRoute()
+
+// Computada para mostrar/ocultar la barra según la ruta
+const mostrarNavbar = computed(() => route.path !== '/')
 </script>
 
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-purple-700 via-indigo-800 to-blue-900 text-white">
-    <NavBar />
+  <div class="min-h-screen bg-[#0efff9] text-white">
+    <!-- Solo se muestra si no estamos en /login -->
+    <NavBar v-if="mostrarNavbar" />
     <RouterView />
   </div>
 </template>

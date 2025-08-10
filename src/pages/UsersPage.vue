@@ -3,5 +3,5 @@
 </template>
 
 <script setup lang="ts">
-import UsersForm from '@/modules/users/views/UsersForm.vue'
+import UsersForm from '@/modules/users/views/login.vue'
 </script>
